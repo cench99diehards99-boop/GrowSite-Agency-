@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrowSite Agency | Websites From $50 in Zimbabwe & other countries</title>
+<meta name="description" content="GrowSite Agency builds fast, modern websites for businesses in Zimbabwe & others countries. Websites from $50. Lodges, Shops, Schools, Starlink. WhatsApp 0783246048">
+<meta name="keywords" content="website Zimbabwe, website South Africa, GrowSite Agency, cheap website, lodge website, shop website">
+<meta name="author" content="GrowSite Agency - Elvis Chimame ">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="GrowSite Agency - Your Business, Online. Growing.">
+<meta property="og:description" content="Websites from $50. Fast, Modern, Trusted. WhatsApp 0783246048">
+<meta property="og:image" content="https://growsite-agency.vercel.app/logo.jpg">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0a0a0a;color:#fff;line-height:1.6}
+header{position:sticky;top:0;width:100%;background:#0a0a0a;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:200;border-bottom:2px solid #ff6b00;flex-wrap:wrap;gap:8px}
+.logo{display:flex;align-items:center;gap:10px;cursor:pointer}
+.logo-icon{width:42px;height:42px;background:linear-gradient(135deg,#ff6b00,#ffc107);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;color:#000}
+.logo-text{font-size:19px;font-weight:900;line-height:1}.logo-text span{color:#ff6b00}.logo-text small{color:#ffc107;font-size:9px;display:block;letter-spacing:2px;margin-top:2px}
+nav a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;cursor:pointer;padding:6px 8px;border-radius:8px}
+nav a:hover{background:#ff6b00;color:#000}
+select.lang{background:#161616;color:#ffc107;border:1px solid #ff6b00;border-radius:8px;padding:6px}
+.modeBtn{background:#ff6b00;color:#000;border:none;padding:7px 12px;border-radius:20px;font-weight:900;cursor:pointer}
+.page{display:none;padding:20px 16px 40px;max-width:1100px;margin:auto}
+.page.active{display:block}
+.hero{position:relative;overflow:hidden;text-align:center;padding:80px 15px 80px;border-radius:20px;border:1px solid #ff6b00;background:#000}
+.hero video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0.25;filter:blur(2px)}
+.hero-overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.85))}
+.hero > *{position:relative;z-index:2}
+.hero h1{font-size:40px;line-height:1.1;text-shadow:0 3px 15px #000;color:#fff}.hero h1 b{color:#ff6b00}.hero h1 i{color:#ffc107;font-style:normal}
+.hero p{color:#fff;margin:16px auto;max-width:700px;text-shadow:0 2px 10px #000}
+.hero-logo{width:80px;height:80px;background:linear-gradient(135deg,#ff6b00,#ffc107);border-radius:22px;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900;color:#000;margin:0 auto 14px}
+.btn{display:inline-block;background:linear-gradient(90deg,#ff6b00,#ffc107);color:#000;padding:14px 26px;border-radius:30px;font-weight:900;text-decoration:none;margin:5px;border:none;cursor:pointer}
+.btn2{display:inline-block;border:2px solid #ff6b00;color:#fff;padding:12px 24px;border-radius:30px;font-weight:800;text-decoration:none;margin:5px;cursor:pointer;background:transparent}
+.badge{background:#ff6b00;color:#000;padding:7px 14px;border-radius:20px;font-size:13px;font-weight:800;display:inline-block;margin-bottom:12px}
+h2{font-size:28px;margin:10px 0 8px;color:#fff;padding-top:5px}h2 span{color:#ff6b00}.sub{color:#aaa;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:14px}
+.card{background:#161616;border:1px solid #333;border-radius:18px;padding:20px}
+.card h3{color:#ffc107;margin-bottom:6px}.card p{color:#bbb;font-size:14px}.card ul{color:#ccc;font-size:14px;margin:10px 0 0 18px}
+.card .price{font-size:32px;font-weight:900;color:#ff6b00;margin:8px 0}
+.card.featured{border:2px solid #ff6b00;background:#201400}
+.bigbox{background:#1a0f00;border:1px solid #ff6b00;border-radius:20px;padding:22px;margin-top:18px}
+.bigbox h2{color:#fff}.bigbox p{color:#ccc}
+.work{border-radius:18px;overflow:hidden;background:#161616;border:1px solid #333}
+.work img{width:100%;height:160px;object-fit:cover}.work div{padding:14px}.work div b{color:#ffc107}.work div p{color:#bbb;font-size:13px}
+.tag{display:inline-block;background:#222;padding:4px 10px;border-radius:20px;font-size:11px;color:#ffc107;margin:3px 2px}
+input,textarea,select{width:100%;padding:13px;margin:7px 0;border-radius:12px;border:1px solid #333;background:#161616;color:#fff}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}
+.cal div{background:#222;padding:12px 0;text-align:center;border-radius:10px;cursor:pointer;font-size:14px;color:#fff}
+.cal div:hover{background:#ff6b00;color:#000}.cal div.booked{background:#ff6b00;color:#000;font-weight:900}
+.cal div.taken{background:#333;color:#666;text-decoration:line-through}
+.chatbox{background:#111;border:1px solid #333;border-radius:18px;padding:14px;max-height:320px;overflow-y:auto}
+.msg{background:#222;padding:10px 12px;border-radius:12px;margin:6px 0;font-size:14px;color:#fff}
+.msg.ai{background:#1a2e00;border:1px solid #3a5a00;color:#fff}
+.dash{background:#111;border:1px solid #333;border-radius:18px;padding:18px}
+.dash p{color:#fff}.dash b{color:#fff}
+.bar{height:18px;background:#222;border-radius:10px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#ff6b00,#ffc107)}
+footer{text-align:center;padding:30px;color:#888;font-size:13px;border-top:1px solid #222;margin-top:30px}
+footer b{color:#fff}
+.adminLink{color:#333;font-size:11px;cursor:pointer}
+.fab{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;padding:13px 18px;border-radius:50px;font-weight:900;text-decoration:none;z-index:300}
+.result{padding:16px;border-radius:14px;text-align:center;font-weight:800;margin-top:12px;display:none}
+.result.yes{background:#1a2e00;border:1px solid #7ac600;color:#b6ff5e}
+.result.no{background:#3a0000;border:1px solid #ff4444;color:#ffaaaa}
+.client{background:#222;border-radius:12px;padding:12px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.client b{color:#ffc107}.client small{color:#aaa;display:block}
+.paid{color:#7ac600;font-weight:900}.unpaid{color:#ff6b00;font-weight:900}
+.stats{display:flex;gap:10px;text-align:center}
+.stats div{flex:1;background:#161616;border:1px solid #333;border-radius:14px;padding:12px;color:#fff}
+.stats b{font-size:22px;color:#ff6b00;display:block}
+.earnbox{background:linear-gradient(90deg,#ff6b00,#ffc107);color:#000;border-radius:18px;padding:18px;text-align:center;margin:14px 0}
+.earnbox b{font-size:32px;display:block}
+.lockbox{background:#161616;border:2px solid #ff6b00;border-radius:20px;padding:26px;text-align:center;max-width:420px;margin:30px auto}
+.lockbox h3{color:#ffc107;margin-bottom:8px}.lockbox p{color:#bbb;font-size:14px}
+body.light{background:#f2f2f2;color:#111}
+body.light header{background:#fff}
+body.light .logo-text{color:#111}
+body.light nav a{color:#111}
+body.light h2{color:#111}
+body.light h2 span{color:#e65100}
+body.light .sub{color:#555}
+body.light .card,body.light .dash,body.light .chatbox,body.light .work,body.light .stats div,body.light .lockbox{background:#fff;border-color:#ddd;color:#111}
+body.light .card h3,body.light .lockbox h3{color:#b88600}
+body.light .card p,body.light .card ul,body.light .work div p,body.light .bigbox p,body.light .lockbox p{color:#333}
+body.light .card .price{color:#e65100}
+body.light .card.featured{background:#fff3e0;border-color:#ff6b00}
+body.light .bigbox{background:#fff3e0}
+body.light .bigbox h2{color:#111}
+body.light .bigbox p{color:#333}
+body.light .bigbox p b{color:#e65100 !important}
+body.light input,body.light textarea,body.light select{background:#fff;color:#111;border-color:#bbb}
+body.light select.lang{background:#fff;color:#111}
+body.light footer{color:#555;background:#fff}
+body.light footer b{color:#111}
+body.light .hero{border-color:#ff6b00}
+body.light .hero .btn2{color:#fff;border-color:#ff6b00}
+body.light .btn2{color:#111;border-color:#e65100}
+body.light .msg{background:#eee;color:#111}
+body.light .msg.ai{background:#d9f2d9;color:#111;border-color:#7ac600}
+body.light .cal div{background:#eee;color:#111}
+body.light .client{background:#f2f2f2;color:#111}
+body.light .client b{color:#b88600}
+body.light .client small{color:#555}
+body.light .work div b{color:#b88600}
+body.light .tag{background:#ffe0b2;color:#8a4b00}
+body.light .dash p,body.light .dash b{color:#111}
+body.light .dash p span{color:#e65100 !important}
+body.light .bar{background:#ddd}
+body.light .stats div{color:#111}
+body.light .stats b{color:#e65100}
+body.light .paid{color:#2e7d32}
+body.light .unpaid{color:#e65100}
+body.light #bookResult{color:#e65100 !important}
+body.light #dashMsg{color:#2e7d32 !important}
+@media(max-width:700px){.grid,.grid3{grid-template-columns:1fr}.hero h1{font-size:30px}.stats{flex-direction:column}}
+.nav-bar{
+  display:flex !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
+  overflow-x:auto !important;
+  white-space:nowrap !important;
+  gap:15px !important;
+  padding:10px !important;
+  scrollbar-width:none;
+}
+.nav-bar::-webkit-scrollbar{display:none}
+.nav-bar a{
+  flex-shrink:0 !important;
+  white-space:nowrap !important;
+}
+.pages-row{
+  display:flex !important;
+  flex-direction:row !important;
+  overflow-x:auto !important;
+  gap:12px !important;
+  scroll-snap-type:x mandatory;
+}
+.pages-row > *{
+  flex:0 0 85% !important;
+  scroll-snap-align:start;
+}
+</style>
+</style>
+</head>
+<body>
+<header>
+<div class="logo" onclick="show('home')"><div class="logo-icon">G</div><div class="logo-text">GROWSITE<span> AGENCY</span><small>YOUR BUSINESS, ONLINE. GROWING.</small></div></div>
+<nav>
+<a onclick="show('home')">Home</a><a onclick="show('services')">Services</a><a onclick="show('work')">Work</a><a onclick="show('pricing')">Pricing</a><a onclick="show('book')">Book Now</a><a onclick="show('pay')">Pay</a><a onclick="show('chat')">AI Chat</a><a onclick="show('dash')">Dashboard</a><a onclick="show('contact')">Contact</a>
+</nav>
+<select class="lang" onchange="setLang(this.value)"><option value="en">English</option><option value="sn">Shona</option><option value="zu">Zulu</option></select>
+<button class="modeBtn" onclick="toggleMode()" id="modeBtn">☀️ Light</button>
+</header>
+
+<div id="home" class="page active">
+<div class="hero">
+<video id="heroVideo" autoplay muted loop playsinline src="/lv_7538570204821949757_20261204150642.mp4"></video>
+<div class="hero-overlay"></div>
+<button onclick="toggleSound()" id="soundBtn" style="position:absolute;top:12px;right:12px;z-index:5;background:#ff6b00;color:#000;border:none;padding:10px 14px;border-radius:30px;font-weight:900;cursor:pointer">🔊 Tap for Sound</button>
+<div class="hero-logo">G</div>
+<span class="badge">🔥 CHRISTMAS SPECIAL - FROM R650 - ENDS 25 DEC</span>
+<h1 id="t-title">We Build Websites<br><b>That Bring You</b><br><i>Real Customers.</i></h1>
+<p id="t-subtitle">Is your business invisible on Google? We build fast, beautiful websites for lodges,companies, fashion stores, schools & churches in all countries.</p>
+<button class="btn" onclick="show('book')">📅 Book Your Website Now</button>
+<a class="btn2" onclick="show('work')">See Our Work →</a>
+</div>
+<h2>Try Our <span>Live Features - They Really Work!</span></h2>
+<div class="grid3">
+<div class="card"><h3>🤖 AI Chat - Try It</h3><p>Type "price" or "how long". It answers you.</p><br><button class="btn2" onclick="show('chat')">Open AI Chat →</button></div>
+<div class="card"><h3>📅 Booking Calendar - Try It</h3><p>Click any date, it will book it for you instantly.</p><br><button class="btn2" onclick="show('book')">Open Calendar →</button></div>
+<div class="card"><h3>💳 Payment Demo - Try It</h3><p>Choose a package, enter name, it shows payment success.</p><br><button class="btn2" onclick="show('pay')">Try Payment →</button></div>
+</div>
+<h2>Why <span>GrowSite?</span></h2>
+<div class="grid3">
+<div class="card"><h3>📱 Works On Every Phone</h3><p>Perfect on Samsung, iPhone, Huawei. Loads in under 3 seconds even on slow data.</p></div>
+<div class="card"><h3>📍 Found On Google</h3><p>We submit you to Google & Maps. Search "Lodge in Mamelodi" - you appear.</p></div>
+<div class="card"><h3>💬 WhatsApp Booking</h3><p>Customer clicks, talks to you on WhatsApp. Booking, ordering, all on WhatsApp.</p></div>
+<div class="card"><h3>💰 Pay When You Love It</h3><p>Free sample first. Pay only when you love it.Pay using  EcoCash </p></div>
+<div class="card"><h3>⚡ Ready In 2-3 Days</h3><p>Most websites ready in 2 days. Premium in 5 days.</p></div>
+<div class="card"><h3>🛡️ Care Plan R200/mo</h3><p>We update prices, photos, keep site safe.</p></div>
+</div>
+<div class="bigbox"><h2>How It Works</h2><p><b style="color:#ffc107">1. Tell Us</b> - Send business name, photos, prices on WhatsApp.<br><b style="color:#ffc107">2. Free Sample</b> - We build & send link next day.<br><b style="color:#ffc107">3. Go Live</b> - You love it, you pay, we publish on Google.</p><br><button class="btn" onclick="show('book')">Start My FREE Sample →</button></div>
+<h2>What Clients Say</h2>
+<div class="grid3">
+<div class="card"><p>"Bookings doubled after GrowSite put me on Google!"</p><h3>⭐⭐⭐⭐⭐ Many Lodges</h3></div>
+<div class="card"><p>"My  website ready in 2 days!"</p><h3>⭐⭐⭐⭐⭐ Churches </h3></div>
+<div class="card"><p>"Customers order on website, I get it on WhatsApp!"</p><h3>⭐⭐⭐⭐⭐ Drip Store</h3></div>
+</div>
+</div>
+
+<div id="services" class="page">
+<h2>Our <span>Services</span></h2><p class="sub">Everything your business needs.</p>
+<div class="card"><h3>🏨 Lodge & B&B Websites</h3><ul><li>Rooms with photos & prices</li><li>Booking form to WhatsApp</li><li>Google Maps</li><li>Reviews, Seasonal specials</li></ul></div>
+<div class="card"><h3>💈 Barbershop & Salon</h3><ul><li>Price list - cuts, dye, fade</li><li>Gallery, Book on WhatsApp</li><li>Hours & Location</li></ul></div>
+<div class="card"><h3>🛍️ Online Shops</h3><ul><li>Products, Cart to WhatsApp</li><li>Search & Categories</li><li>Customer Login, Delivery options</li></ul></div>
+<div class="card"><h3>🏫 School Websites</h3><ul><li>Admissions form online</li><li>Fees, Subjects, Announcements</li></ul></div>
+<div class="card"><h3>🏗️ Construction Websites</h3><ul><li>Services, Before/After gallery</li><li>Get a Quote form</li></ul></div>
+<div class="card"><h3>⛪ Church Websites</h3><ul><li>Service times, Events</li><li>Donations, Live stream</li></ul></div>
+</div>
+
+<div id="work" class="page">
+<h2>Our <span>Work 2026</span></h2><p class="sub">Real websites we built this year.</p>
+<div class="grid">
+<div class="work"><img src="/IMG-20261206-WA9377.jpg" style="cursor:pointer" onclick="openFull('lodge.jpg','Big Companies')"><div><b>Big Companies</b><p>E-commerce, WhatsApp booking, Maps.</p><span class="tag">Lodge</span></div></div>
+<div class="work"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800"><div><b>Many Lodges In Different Nations</b><p>Fast booking website.</p><span class="tag">Lodge</span></div></div>
+<div class="work"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=800"><div><b>Trending Drip Stores in  all nations </b><p>Shop with cart to WhatsApp.</p><span class="tag">Shop</span></div></div>
+<div class="work"><img src="/IMG-20261206-WA4928.jpg"><div><b> Renovations (SC Renovations)</b><p>Building, welding, painting.</p><span class="tag">Construction</span></div></div>
+<div class="work"><img src="/IMG-20261205-WA5409.jpg"><div><b>Masvingo Fashion Hub - NEW Dec 2026</b><p>Categories, search, WhatsApp orders.</p><span class="tag">NEW 2026</span></div></div>
+<div class="work"><img src="/IMG-20261205-WA0702.jpg"><div><b>GraceWood School - NEW Dec 2026</b><p>Admissions, fees, announcements.</p><span class="tag">NEW 2026</span></div></div>
+</div>
+</div>
+
+<div id="pricing" class="page">
+<h2 style="text-align:center">Christmas <span>Pricing</span></h2>
+<div class="grid3">
+<div class="card"><h3>🌱 Basic</h3><div class="price">R650</div><ul><li>3 Pages</li><li>WhatsApp Button</li><li>On Google</li><li>Ready in 2 Days</li></ul><br><button class="btn2" onclick="quickPay('Basic - R650')">Choose Basic</button></div>
+<div class="card featured"><h3>⭐ Standard</h3><div class="price">R1200</div><ul><li>5-6 Pages</li><li>Gallery + Booking</li><li>Google Maps</li><li>Ready in 3 Days</li></ul><br><button class="btn" onclick="quickPay('Standard - R1200')">Choose Standard</button></div>
+<div class="card"><h3>👑 Premium</h3><div class="price">R2000</div><ul><li>Online Shop + Cart</li><li>Customer Login</li><li>Orders to WhatsApp</li><li>Ready in 5 Days</li></ul><br><button class="btn2" onclick="quickPay('Premium - R2000')">Choose Premium</button></div>
+</div>
+</div>
+
+<div id="book" class="page">
+<h2>📅 <span>Book Your Website</span> - Live Calendar</h2>
+<p class="sub">Click a date - it books instantly. Then fill your details.</p>
+<div class="card"><b>December 2026 - Choose Your Start Date:</b>
+<div class="cal" id="cal"></div>
+<p id="bookResult" style="color:#ffc107;margin-top:12px;font-weight:800">No date selected yet. Click a date above 👆</p>
+</div>
+<div class="card" style="margin-top:14px">
+<input id="bName" placeholder="Your Name">
+<input id="bBiz" placeholder="Your Business Name">
+<select id="bPack"><option>Basic - R650</option><option>Standard - R1200</option><option>Premium - R2000</option></select>
+<button class="btn" style="width:100%" onclick="confirmBooking()">Confirm Booking → Send To WhatsApp</button>
+</div>
+</div>
+
+<div id="pay" class="page">
+<h2>💳 <span>Pay For Your Website</span> - Demo Working</h2>
+<p class="sub">Choose package, enter details, see success.</p>
+<div class="card">
+<label>Choose Package:</label>
+<select id="payPack"><option>Basic - R650</option><option>Standard - R1200</option><option>Premium - R2000</option><option>Care Plan - R200/month</option></select>
+<input id="payName" placeholder="Your Full Name">
+<input id="payPhone" placeholder="Your WhatsApp Number">
+<option id="payMethod">
+<option>EcoCash (Zim)</option>
+<button class="btn" style="width:100%" onclick="doPay()">Pay Now →</button>
+<div id="payResult" style="margin-top:14px"></div>
+</div>
+<div class="card" style="margin-top:14px"><h3>How Real Payment Works:</h3><p>1. You see FREE sample first.<br>2. You love it.<br>3. You pay via  / EcoCash.<br>4. We publish your website same day.</p></div>
+</div>
+
+<div id="chat" class="page">
+<h2>🤖 <span>GrowSite AI Assistant</span> - Ask Me Anything</h2>
+<p class="sub">Type: price, how long, lodge, shop, school, payment, 2027</p>
+<div class="chatbox" id="chatBox">
+<div class="msg ai">👋 Hi! I'm GrowSite AI. Ask me about prices, how long it takes, or what website you need. Try typing "price"!</div>
+</div>
+<input id="chatInput" placeholder="Type here... e.g price, how long, lodge" onkeypress="if(event.key==='Enter') sendChat()">
+<button class="btn" style="width:100%" onclick="sendChat()">Send Message</button>
+<div style="margin-top:10px"><button class="btn2" onclick="askQuick('price')">Price?</button><button class="btn2" onclick="askQuick('how long')">How long?</button><button class="btn2" onclick="askQuick('lodge')">Lodge website?</button><button class="btn2" onclick="askQuick('payment')">How to pay?</button></div>
+</div>
+
+<div id="dash" class="page">
+<h2>📊 <span>Business Dashboard</span> - Live Demo</h2>
+<p class="sub">Click Refresh to see numbers change.</p>
+<div class="dash">
+<p><b>Visitors This Week:</b> <span id="visitors" style="color:#ffc107;font-size:22px">1,248</span></p>
+<div class="bar"><i id="bar1" style="width:80%"></i></div>
+<p><b>WhatsApp Messages:</b> <span id="msgs" style="color:#ffc107;font-size:22px">86</span></p>
+<div class="bar"><i style="width:60%"></i></div>
+<p><b>Bookings:</b> <span id="books" style="color:#ffc107;font-size:22px">24</span></p>
+<div class="bar"><i style="width:45%"></i></div>
+<p id="dashMsg" style="color:#7ac600;margin-top:10px">✅ Your website is performing well!</p>
+<button class="btn" onclick="refreshDash()">🔄 Refresh Dashboard</button>
+</div>
+</div>
+
+<div id="clients" class="page">
+<h2>🔐 <span>Client Checker</span> - For GrowSite Only</h2>
+<p class="sub">This Page can be only accessed by the admin(Elvis Chimame).</p>
+<div id="clientsLock" class="lockbox">
+<h3>🔒 Enter Password</h3>
+<p>Enter password to check  on clients .</p>
+<input type="password" id="clientPass" placeholder="Password..." onkeypress="if(event.key==='Enter') unlockClients()">
+<button class="btn" onclick="unlockClients()">Unlock →</button>
+<p id="passError" style="color:#ff4444;font-size:13px;margin-top:10px;display:none">❌ Invalid password, please try again</p>
+</div>
+<div id="clientsContent" style="display:none">
+<div class="earnbox">💰 Total Balance <b id="totalEarned">R0</b><small id="earnDetail" style="font-size:13px;font-weight:600">0 paid clients</small></div>
+<div class="stats">
+<div><b id="totalClients">0</b>Total Clients</div>
+<div><b id="paidClients">0</b>Paid ✅</div>
+<div><b id="unpaidClients">0</b>Not Paid ❌</div>
+</div>
+<div class="card">
+<h3>🔍 1. CHECK Client</h3>
+<input id="search" placeholder="Enter Name or WhatsApp number..." oninput="checkClient()">
+<button class="btn" onclick="checkClient()">Check Now →</button>
+<div id="checkResult" class="result"></div>
+</div>
+<div class="card">
+<h3>➕ 2. Add another client</h3>
+<input id="cName" placeholder="Zita - e.g Elvis Chimame">
+<input id="cPhone" placeholder="WhatsApp Number - e.g 0783246048">
+<input id="cBiz" placeholder="Business - e.g Sunset Lodge">
+<select id="cPack"><option>Basic - R650</option><option>Standard - R1200</option><option>Premium - R2000</option><option>Care Plan - R200</option></select>
+<select id="cStatus"><option value="paid">✅ Paid - CLIENT</option><option value="unpaid">❌ Not paid - NOT CLIENT</option><option value="deposit">🟡 Abhadhara Deposit Chete</option></select>
+<input id="cAmount" placeholder="Amount Paid- e.g 650">
+<button class="btn" onclick="addClient()">Save Client →</button>
+</div>
+<div class="card">
+<h3>📋 3. My Clients 😀</h3>
+<input id="filter" placeholder="Search in clients..." oninput="renderClients()">
+<div id="list"></div>
+<button class="btn2" onclick="lockClients()" style="margin-top:10px">🔒 Lock Again</button>
+<button class="btn2" onclick="clearAll()" style="margin-top:10px">🗑️ Delete All</button>
+</div>
+</div>
+</div>
+
+<div id="contact" class="page">
+<h2>Let's Grow <span>Your Business</span></h2>
+<form onsubmit="sendWA(event)">
+<input id="name" placeholder="Your Full Name *" required>
+<input id="biz" placeholder="Your Business Name *" required>
+<input id="phone" placeholder="Your WhatsApp Number *" required>
+<select id="type"><option>Lodge / B&B</option><option>Barbershop</option><option>Drip Store</option><option>School</option><option>Church</option><option>Other</option></select>
+<textarea id="msg" placeholder="Tell us about your business..."></textarea>
+<button class="btn" style="width:100%" type="submit">Send On WhatsApp →</button>
+</form>
+<div class="card" style="margin-top:14px"><h3>📲 WhatsApp: 0783246048</h3><p>,All countries| All nations<br>Mon-Sat 7am-10pm, Sun 10am-6pm</p></div>
+</div>
+
+<footer><b>GROWSITE AGENCY</b><br>Your Business, Online. Growing.<br>WhatsApp 0783246048 | © 2026 - 2027 GrowSite Agency<br><br><a class="adminLink" onclick="show('clients')">• Admin</a></footer>
+<a class="fab" href="https://wa.me/263783246048?text=Hi GrowSite! I want a website">💬 WhatsApp</a>
+
+<script>
+function toggleSound(){let v=document.getElementById('heroVideo');v.muted=!v.muted;document.getElementById('soundBtn').innerText=v.muted?'🔊 Tap for Sound':'🔇 Mute';}
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+function toggleMode(){let b=document.body;let btn=document.getElementById('modeBtn');b.classList.toggle('light');if(b.classList.contains('light')){btn.innerText='🌙 Dark'}else{btn.innerText='☀️ Light'}}
+let selectedDate="";let cal=document.getElementById('cal');let taken=[3,7,12,20];
+for(let d=1;d<=31;d++){let div=document.createElement('div');div.innerText=d;if(taken.includes(d)){div.className='taken';}else{div.onclick=()=>{document.querySelectorAll('.cal div').forEach(x=>x.classList.remove('booked'));div.classList.add('booked');selectedDate=d+" Dec 2026";document.getElementById('bookResult').innerText="✅ You selected: "+selectedDate;}}cal.appendChild(div);}
+function confirmBooking(){let n=document.getElementById('bName').value;let b=document.getElementById('bBiz').value;let p=document.getElementById('bPack').value;if(!selectedDate){alert("Please click a date first!");return;}if(!n||!b){alert("Please enter your name & business name");return;}let t="Hi GrowSite! I want to book. Name: "+n+", Business: "+b+", Package: "+p+", Start Date: "+selectedDate;window.open("https://wa.me/263783246048?text="+encodeURIComponent(t),"_blank");}
+function quickPay(pack){document.getElementById('payPack').value=pack;show('pay');}
+function doPay(){let n=document.getElementById('payName').value;let ph=document.getElementById('payPhone').value;let pk=document.getElementById('payPack').value;let m=document.getElementById('payMethod').value;if(!n||!ph){document.getElementById('payResult').innerHTML="<p style='color:#ff6b00;font-weight:800'>⚠️ Please enter your name & WhatsApp number</p>";return;}document.getElementById('payResult').innerHTML="<div style='background:#1a2e00;border:1px solid #7ac600;padding:16px;border-radius:12px'><b style='color:#b6ff5e'>✅ PAYMENT SUCCESSFUL (Demo)!</b><p style='color:#fff'>Thank you "+n+"! You chose "+pk+" via "+m+". We will WhatsApp you on "+ph+" in 5 minutes.</p></div>";}
+function askQuick(q){document.getElementById('chatInput').value=q;sendChat();}
+function sendChat(){let inp=document.getElementById('chatInput');let q=inp.value.toLowerCase().trim();if(!q) return;let box=document.getElementById('chatBox');box.innerHTML+="<div class='msg'>🧑 You: "+inp.value+"</div>";let ans="Great question! We build websites from R650. Basic R650, Standard R1200, Premium R2000. Want a FREE sample? WhatsApp 0783246048";if(q.includes('price')||q.includes('cost')||q.includes('much')) ans="💰 Our prices: Basic R650, Standard R1200, Premium R2000. Christmas Special ends 25 Dec!";else if(q.includes('long')) ans="⚡ Basic ready in 2 days, Standard in 3 days, Premium in 5 days.";else if(q.includes('lodge')) ans="🏨 For lodges we build rooms, prices, gallery, WhatsApp booking & Google Maps. From R650.";else if(q.includes('shop')||q.includes('drip')) ans="🛍️ For shops we build online shop with cart that sends orders to your WhatsApp. From R2000.";else if(q.includes('school')) ans="🏫 For schools we build admissions form, fees, announcements & gallery. From R1200.";else if(q.includes('pay')) ans="💳 You pay AFTER you love the FREE sample. SA: Capitec. Zim: EcoCash / Mukuru.";else if(q.includes('hello')||q.includes('hi')) ans="👋 Hello! Welcome to GrowSite! What business do you have? Lodge, shop, barber, school?";box.innerHTML+="<div class='msg ai'>🤖 GrowSite AI: "+ans+"</div>";inp.value="";box.scrollTop=box.scrollHeight;}
+function refreshDash(){let v=Math.floor(1000+Math.random()*800);let m=Math.floor(50+Math.random()*80);let b=Math.floor(15+Math.random()*30);document.getElementById('visitors').innerText=v.toLocaleString();document.getElementById('msgs').innerText=m;document.getElementById('books').innerText=b;document.getElementById('bar1').style.width=Math.min(95, v/1500*100)+"%";document.getElementById('dashMsg').innerText="✅ Updated just now! "+v+" people visited your site this week.";}
+function setLang(l){if(l==='sn'){document.getElementById('t-title').innerHTML="Tinovaka Ma Website<br><b>Anokuunzira</b><br><i>Vatengi Chaivo.</i>";document.getElementById('t-subtitle').innerText="Bhizinesi rako harisi pa Google? Tinovaka ma website akanaka, anokurumidza e ma lodge, ma barbershop, ma drip store, zvikoro & machechi mu SA & Zim.";}else if(l==='zu'){document.getElementById('t-title').innerHTML="Sakha Ama Website<br><b>Akulethela</b><br><i>Amakhasimende Angempela.</i>";document.getElementById('t-subtitle').innerText="Ibhizinisi lakho alikho ku Google? Sakha ama website amahle, asheshayo e lodge, barbershop, drip store, izikole & amasonto e SA & Zim.";}else{document.getElementById('t-title').innerHTML="We Build Websites<br><b>That Bring You</b><br><i>Real Customers.</i>";document.getElementById('t-subtitle').innerText="Is your business invisible on Google? We build fast, beautiful websites for lodges, barbershops, drip stores, schools & churches in all countries.";}}
+function sendWA(e){e.preventDefault();let n=document.getElementById('name').value;let b=document.getElementById('biz').value;let ph=document.getElementById('phone').value;let t=document.getElementById('type').value;let m=document.getElementById('msg').value;let text="Hi GrowSite! I'm "+n+" ("+ph+") from "+b+" - "+t+". "+m;window.open("https://wa.me/263783246048?text="+encodeURIComponent(text),"_blank")}
+let CLIENT_PASSWORD="202020";let clientsUnlocked=false;
+function unlockClients(){let p=document.getElementById('clientPass').value;if(p===CLIENT_PASSWORD){clientsUnlocked=true;document.getElementById('clientsLock').style.display='none';document.getElementById('clientsContent').style.display='block';document.getElementById('passError').style.display='none';renderClients();}else{document.getElementById('passError').style.display='block';document.getElementById('clientPass').value="";}}
+function lockClients(){clientsUnlocked=false;document.getElementById('clientsLock').style.display='block';document.getElementById('clientsContent').style.display='none';document.getElementById('clientPass').value="";}
+let clients = JSON.parse(localStorage.getItem('growClients') || '[]');
+if(clients.length===0){clients=[{name:"Sunset View Lodge",phone:"0781111111",biz:"Sunset Lodge",pack:"Standard - R1200",status:"paid",amount:"1200"},{name:"Tendai Moyo",phone:"0782222222",biz:"Tendai Barber",pack:"Basic - R650",status:"unpaid",amount:"0"}];localStorage.setItem('growClients',JSON.stringify(clients));}
+function saveClients(){localStorage.setItem('growClients',JSON.stringify(clients));renderClients();}
+function checkClient(){let q=document.getElementById('search').value.toLowerCase().trim();let box=document.getElementById('checkResult');if(!q){box.style.display='none';return;}let found=clients.find(c=>c.name.toLowerCase().includes(q)||c.phone.includes(q)||c.biz.toLowerCase().includes(q));box.style.display='block';if(!found){box.className='result no';box.innerHTML="❌ HAASI CLIENT<br><small>Munhu uyu haasati abhadhara.</small>";}else if(found.status==='paid'){box.className='result yes';box.innerHTML="✅ I CLIENT - ABHADHARA<br><small>"+found.name+" - "+found.biz+" - R"+found.amount+" paid.</small>";}else if(found.status==='deposit'){box.className='result no';box.innerHTML="🟡 DEPOSIT CHETE<br><small>"+found.name+" abhadhara deposit R"+found.amount+"</small>";}else{box.className='result no';box.innerHTML="❌ HAASI CLIENT - HAANA KUBHADHARA<br><small>"+found.name+" - "+found.biz+"</small>";}}
+function addClient(){let n=document.getElementById('cName').value.trim();let p=document.getElementById('cPhone').value.trim();let b=document.getElementById('cBiz').value.trim();let pk=document.getElementById('cPack').value;let s=document.getElementById('cStatus').value;let a=document.getElementById('cAmount').value.trim()||"0";if(!n||!p){alert("Isa zita ne number!");return;}clients.unshift({name:n,phone:p,biz:b,pack:pk,status:s,amount:a});saveClients();document.getElementById('cName').value="";document.getElementById('cPhone').value="";document.getElementById('cBiz').value="";document.getElementById('cAmount').value="";alert("✅ Client saved: "+n);}
+function toggleStatus(i){let c=clients[i];c.status=c.status==='paid'?'unpaid':'paid';if(c.status==='paid') c.amount=c.pack.replace(/[^0-9]/g,'');saveClients();}
+function delClient(i){if(confirm("Delete "+clients[i].name+"?")){clients.splice(i,1);saveClients();}}
+function renderClients(){if(!clientsUnlocked) return;let f=document.getElementById('filter').value.toLowerCase();let list=document.getElementById('list');let filtered=clients.filter(c=>(c.name+c.phone+c.biz).toLowerCase().includes(f));let paidList=clients.filter(c=>c.status==='paid');let total=0;paidList.forEach(c=>{total+=parseInt(c.amount||0)});let depList=clients.filter(c=>c.status==='deposit');let depTotal=0;depList.forEach(c=>{depTotal+=parseInt(c.amount||0)});document.getElementById('totalClients').innerText=clients.length;document.getElementById('paidClients').innerText=paidList.length;document.getElementById('unpaidClients').innerText=clients.filter(c=>c.status!=='paid').length;document.getElementById('totalEarned').innerText="R"+(total+depTotal).toLocaleString();document.getElementById('earnDetail').innerText=paidList.length+" paid clients + "+depList.length+" deposits";if(filtered.length===0){list.innerHTML="<p style='color:#888;font-size:13px'>Hapana client.</p>";return;}list.innerHTML=filtered.map((c,i)=>{let ri=clients.indexOf(c);let label=c.status==='paid'?"✅ PAID - CLIENT":c.status==='deposit'?"🟡 DEPOSIT":"❌ NOT PAID";let cls=c.status==='paid'?"paid":"unpaid";return "<div class='client'><div><b>"+c.name+"</b><small>"+c.biz+" | "+c.phone+"<br>"+c.pack+" | R"+c.amount+"</small><span class='"+cls+"'>"+label+"</span></div><div><button class='btn2' onclick='toggleStatus("+ri+")'>Change</button><br><button class='btn2' onclick='delClient("+ri+")' style='margin-top:6px'>Delete</button></div></div>";}).join('');}
+function clearAll(){if(confirm("Delete ma clients ESE?")){clients=[];saveClients();}}
+</script>
+<!-- TRACK YOUR ORDER -->
+<section style="padding:30px 15px;background:#111;text-align:center">
+<h2 style="color:#ff6b00;font-size:24px;margin:0">📦 TRACK YOUR ORDER</h2>
+<p style="color:#fff;opacity:0.8">Enter your business name to how long your website will be finished</p>
+
+<input id="trackName" placeholder="E.g. Sunset View Lodge" style="width:90%;max-width:400px;padding:14px;border-radius:30px;border:2px solid #ff6b00;background:#000;color:#fff;text-align:center;font-size:16px;outline:none">
+
+<br><br>
+<button onclick="trackOrder()" style="background:#ff6b00;color:#000;border:none;padding:14px 30px;border-radius:30px;font-weight:900;font-size:16px;cursor:pointer">TRACK NOW →</button>
+
+<div id="trackResult" style="display:none;max-width:450px;margin:20px auto;background:#000;border:1px solid #ff6b00;border-radius:15px;padding:20px;text-align:left;color:#fff">
+<b id="trackBiz" style="color:#ff6b00;font-size:18px"></b><br><br>
+<div style="background:#333;height:12px;border-radius:20px;overflow:hidden"><div id="trackBar" style="height:100%;background:#ff6b00;width:0%;transition:1s"></div></div>
+<p id="trackStatus" style="margin-top:10px"></p>
+<p style="font-size:13px;opacity:0.7">📱 Questions? WhatsApp 0783246048</p>
+</div>
+</section>
+
+<script>
+function trackOrder(){
+  var name = document.getElementById('trackName').value.trim();
+  if(!name){alert('Enter your business name first.);return;}
+  var result = document.getElementById('trackResult');
+  var biz = document.getElementById('trackBiz');
+  var bar = document.getElementById('trackBar');
+  var status = document.getElementById('trackStatus');
+  result.style.display='block';
+  biz.innerText = '🏢 ' + name;
+  var low = name.toLowerCase();
+  if(low.includes('sunset') || low.includes('sc renovation') || low.includes('sc ')){
+    bar.style.width='100%';
+    status.innerHTML='✅ <b>Status: READY!</b><br>Your website finished. Please! check your WhatsApp , link has been send ';
+  } else if(low.includes('lodge') || low.includes('school') || low.includes('shop')){
+    bar.style.width='70%';
+    status.innerHTML='🎨 <b>Status: DESIGNING - 70%</b><br>We are creating your website. We finish it after two/2 days.We will send you a notification on WhatsApp.';
+  } else {
+    bar.style.width='30%';
+    status.innerHTML='📝 <b>Status: ORDER RECEIVED - 30%</b><br>Your order has been found ! please send your pictures and prices of your services.';
+  }
+  result.scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+<script>
+function toggleDark(){
+  document.body.classList.toggle('light-mode');
+  if(document.body.classList.contains('light-mode')){
+    localStorage.setItem('mode','light');
+  } else {
+    localStorage.setItem('mode','dark');
+  }
+}
+// Kana client adzoka, mode yake inoramba iripo
+if(localStorage.getItem('mode')=='light'){
+  document.body.classList.add('light-mode');
+}
+</script>
+<!-- FAQ -->
+<section style="padding:30px 15px;background:#0a0a0a;text-align:center">
+<h2 style="color:#fff;font-size:24px">❓ Frequently Asked Questions</h2>
+
+<details style="max-width:550px;margin:12px auto;background:#111;border:1px solid #222;border-radius:12px;padding:15px;color:#fff;text-align:left;cursor:pointer">
+<summary style="font-weight:700">How long does it take?</summary>
+<p style="opacity:0.8;margin-top:8px">24 - 48 hours. You get a FREE sample first.</p>
+</details>
+
+<details style="max-width:550px;margin:12px auto;background:#111;border:1px solid #222;border-radius:12px;padding:15px;color:#fff;text-align:left;cursor:pointer">
+<summary style="font-weight:700">Do I pay upfront?</summary>
+<p style="opacity:0.8;margin-top:8px">No. You see your website first. You pay only when you love it.</p>
+</details>
+
+<details style="max-width:550px;margin:12px auto;background:#111;border:1px solid #222;border-radius:12px;padding:15px;color:#fff;text-align:left;cursor:pointer">
+<summary style="font-weight:700">Can you build for my country?</summary>
+<p style="opacity:0.8;margin-top:8px">Yes. We build websites for all businesses  Africa</p>
+</details>
+
+<details style="max-width:550px;margin:12px auto;background:#111;border:1px solid #222;border-radius:12px;padding:15px;color:#fff;text-align:left;cursor:pointer">
+<summary style="font-weight:700">How do I pay?</summary>
+<p style="opacity:0.8;margin-top:8px">EcoCash. Easy & safe.</p>
+</details>
+</section>
+
+<!-- MONEY-BACK GUARANTEE -->
+<section style="padding:25px 15px;background:#ff6b00;text-align:center">
+<h2 style="color:#000;font-size:22px;margin:0">🛡️ 100% Satisfaction Guarantee</h2>
+<p style="color:#000;font-weight:600;max-width:550px;margin:10px auto 0">If you don't love your website, you don't pay. Simple as that. We work until you are happy.</p>
+</section>
+
+<!-- CONTACT FORM -->
+<section style="padding:30px 15px;background:#111;text-align:center">
+<h2 style="color:#fff;font-size:24px;margin:0">📝 Get Your FREE Sample</h2>
+<p style="color:#fff;opacity:0.7">Fill this, we reply in 5 mins on WhatsApp</p>
+<input id="cName" placeholder="Your Name" style="width:90%;max-width:400px;padding:14px;border-radius:12px;border:1px solid #333;background:#000;color:#fff;margin:5px;outline:none"><br>
+<input id="cBiz" placeholder="Your Business Name" style="width:90%;max-width:400px;padding:14px;border-radius:12px;border:1px solid #333;background:#000;color:#fff;margin:5px;outline:none"><br>
+<input id="cType" placeholder="Lodge / Shop / School / Barber?" style="width:90%;max-width:400px;padding:14px;border-radius:12px;border:1px solid #333;background:#000;color:#fff;margin:5px;outline:none"><br><br>
+<button onclick="sendForm()" style="background:#ff6b00;color:#000;border:none;padding:15px 35px;border-radius:30px;font-weight:900;font-size:16px;cursor:pointer">GET MY FREE SAMPLE →</button>
+<p style="color:#fff;opacity:0.5;font-size:13px;margin-top:10px">🟢 Available Now - Reply in 5 mins</p>
+</section>
+
+<script>
+function sendForm(){
+  var n=document.getElementById('cName').value.trim();
+  var b=document.getElementById('cBiz').value.trim();
+  var t=document.getElementById('cType').value.trim();
+  if(!n||!b){alert('Isa zita rako ne bhizinesi rako');return;}
+  var msg='Hi GrowSite! I am '+n+', my business is '+b+' ('+t+'). I want my FREE sample please.';
+  window.open('https://wa.me/263783246048?text='+encodeURIComponent(msg),'_blank');
+}
+</script>
+</html>
